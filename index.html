@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1E3A5F">
+  <meta name="description" content="以客語拼音、多語詞彙與歌曲靈感，寫下山城的聲音。">
+  <title>山个聲 — 客語拼音對照與歌曲創作靈感</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="山个聲首頁">
+      <span class="brand-mark" aria-hidden="true">山</span>
+      <span class="brand-copy"><strong>山个聲</strong><small>Hakka words &amp; songs</small></span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="#dictionary">拼音詞庫</a>
+      <a href="#studio">靈感工作室</a>
+      <a href="#about">關於計畫</a>
+    </nav>
+    <a class="header-cta" href="#studio">開始寫一首歌 <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> 山城採集・聲音創作計畫 <span class="eyebrow-en">FIELD NOTES NO. 01</span></div>
+        <h1>讓客語，<br><em>唱出新的故事。</em></h1>
+        <p class="hero-lede">從一個詞、一種腔調開始。收集山城的日常聲音，慢慢寫成你的下一首歌。</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#dictionary">探索客語詞庫 <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#studio">去靈感工作室 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-footnote"><span class="mini-rule"></span> 用熟悉的聲音，寫還沒說過的事。</div>
+      </div>
+      <div class="hero-art" aria-label="山城茶園與遠山的插畫">
+        <div class="art-sun"></div><div class="art-mountain mountain-back"></div><div class="art-mountain mountain-mid"></div><div class="art-mountain mountain-front"></div>
+        <div class="art-field field-one"></div><div class="art-field field-two"></div><div class="art-field field-three"></div>
+        <div class="art-label"><span>北緯 24° 42′</span><span>新竹・台灣</span></div>
+        <div class="art-stamp">山<br>城<br>慢<br>調</div>
+        <div class="art-caption"><span>FIELD RECORDING</span><strong>風過茶園的下午</strong></div>
+        <svg class="bird-lines" viewBox="0 0 120 48" aria-hidden="true"><path d="M3 29c10-15 20-15 29 0 9-15 20-15 29 0M66 14c8-11 15-11 23 0 8-11 15-11 23 0"/></svg>
+      </div>
+      <div class="hero-index">01 <span>／</span> 04</div>
+    </section>
+
+    <section class="intro-strip" id="about">
+      <p>語言，是一種回家的方式。</p><span class="strip-line"></span><p>從四縣腔、海陸腔，到你的旋律。</p><span class="strip-note">EST. IN THE MOUNTAINS · 2026</span>
+    </section>
+
+    <section class="dictionary section-wrap" id="dictionary">
+      <div class="section-heading">
+        <div><div class="section-kicker">01 / WORDS IN THE WILD</div><h2>山城詞簿<span class="heading-period">.</span></h2></div>
+        <p>有些風景，客語講起來特別有聲音。<br>找一個詞，替你的故事找到入口。</p>
+      </div>
+      <div class="dictionary-tools">
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="搜尋詞語、拼音或華語意思…" autocomplete="off" aria-label="搜尋客語詞彙"><kbd>⌘ K</kbd></label>
+        <div class="filter-row" id="categoryFilters" role="group" aria-label="詞彙分類篩選"></div>
+      </div>
+      <div class="results-meta"><span id="resultsCount" aria-live="polite"></span><span>點擊複製，將詞語帶進你的歌裡 <span aria-hidden="true">↗</span></span></div>
+      <div class="word-grid" id="wordGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><strong>這一頁還找不到這個詞。</strong><p>換個關鍵字，或探索其他分類看看。</p></div>
+    </section>
+
+    <section class="studio" id="studio">
+      <div class="studio-inner section-wrap">
+        <div class="section-heading studio-heading">
+          <div><div class="section-kicker">02 / SONGWRITING STUDIO</div><h2>靈感工作室<span class="heading-period">.</span></h2></div>
+          <p>選擇一個故事、一種聲音。<br>讓下一首歌，從這裡慢慢長出來。</p>
+        </div>
+        <div class="studio-layout">
+          <aside class="studio-controls">
+            <div class="control-intro"><span class="control-number">A.</span><div><strong>先設定你的方向</strong><small>沒有標準答案，只有喜歡的聲音。</small></div></div>
+            <label class="select-label" for="themeSelect">想寫的故事 <span>THEME</span></label>
+            <select id="themeSelect"></select>
+            <label class="select-label" for="genreSelect">耳邊的聲音 <span>GENRE</span></label>
+            <select id="genreSelect"></select>
+            <label class="select-label" for="dialectSelect">選擇腔調 <span>DIALECT</span></label>
+            <select id="dialectSelect"><option value="sixian">四縣腔 · Sixian</option><option value="hailu">海陸腔 · Hailu</option></select>
+            <button class="button button-orange generate-button" id="generateButton" type="button"><span aria-hidden="true">✳</span> 隨機產生靈感 <span class="button-arrow" aria-hidden="true">↗</span></button>
+            <div class="dice-note"><span>✳</span> 每一次生成，都是新的採集。</div>
+          </aside>
+          <div class="song-output" id="songOutput" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">山</span><span class="brand-copy"><strong>山个聲</strong><small>Hakka words &amp; songs</small></span></a>
+    <p>把山城的聲音，寫進下一首歌。</p><span class="footer-credit">A SMALL CREATIVE TOOL FOR HAKKA STORIES · 2026</span>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
